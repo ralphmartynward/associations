@@ -1,6 +1,5 @@
 {
   "Artilect Fablab": [
-    "https://www.artilect.fr/event/fab-bd-411/register",
     "https://www.artilect.fr/event/fab-tronic-388/register",
     "https://www.artilect.fr/event/blitz-night-461/register",
     "https://www.artilect.fr/event/marche-de-noel-samedi-5-decembre-452/",
@@ -11,7 +10,8 @@
     "https://www.artilect.fr/event/wocsa-cybersecurite-382/register",
     "https://www.artilect.fr/event/marche-de-noel-samedi-12-decembre-454/",
     "https://www.artilect.fr/event/marche-de-noel-dimanche-13-decembre-455/",
-    "https://www.artilect.fr/event/musiclab-tous-les-lundis-18h30-20h-483/register"
+    "https://www.artilect.fr/event/musiclab-tous-les-lundis-18h30-20h-483/register",
+    "https://www.artilect.fr/event/lab-solution-526/register"
   ],
   "Les Halles de la Transition": [
     "https://www.leshallesdelatransition.com/evenements-toulouse/collecte-secours-populaire",
@@ -60,7 +60,6 @@
     "https://lamelee.com/evenement/tech-paf-de-jsco-decembre-a-la-cour-des-consuls/",
     "https://lamelee.com/evenement/cafe-ia-gourmand-de-noel-2/",
     "https://lamelee.com/evenement/cafe-ia-gourmand-de-noel/",
-    "https://lamelee.com/evenement/hackathon-ia-en-sante/",
-    "https://lamelee.com/evenement/nuit-des-reseaux-2026/"
+    "https://lamelee.com/evenement/hackathon-ia-en-sante/"
   ]
 }
