@@ -1,8 +1,5 @@
 {
   "Artilect Fablab": [
-    "https://www.artilect.fr/event/marche-de-noel-dimanche-6-decembre-453/",
-    "https://www.artilect.fr/event/musiclab-tous-les-lundis-18h30-20h-482/register",
-    "https://www.artilect.fr/event/what-do-you-fab-rencontres-et-echanges-entre-membres-361/register",
     "https://www.artilect.fr/event/fab-bd-412/register",
     "https://www.artilect.fr/event/wocsa-cybersecurite-382/register",
     "https://www.artilect.fr/event/marche-de-noel-samedi-12-decembre-454/",
@@ -11,7 +8,10 @@
     "https://www.artilect.fr/event/lab-solution-526/register",
     "https://www.artilect.fr/event/fab-bd-413/register",
     "https://www.artilect.fr/event/marche-de-noel-samedi-19-decembre-456/",
-    "https://www.artilect.fr/event/marche-de-noel-dimanche-20-decembre-457/"
+    "https://www.artilect.fr/event/marche-de-noel-dimanche-20-decembre-457/",
+    "https://www.artilect.fr/event/repas-de-noel-ouvert-a-tous-nos-membres-553/register",
+    "https://www.artilect.fr/event/fab-bd-414/register",
+    "https://www.artilect.fr/event/fab-bd-415/register"
   ],
   "Les Halles de la Transition": [
     "https://www.leshallesdelatransition.com/evenements-toulouse/collecte-secours-populaire",
@@ -53,7 +53,6 @@
   "La Cantine Toulouse": [
     "https://lamelee.com/evenement/masterclass-entrepreneuriale-ai-product-sprint-toulouse/",
     "https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/",
-    "https://lamelee.com/evenement/meetup-jsco-defier-les-gafam-dans-lautomobile/",
-    "https://lamelee.com/evenement/cafe-ia-gourmand-de-noel-2/"
+    "https://lamelee.com/evenement/meetup-jsco-defier-les-gafam-dans-lautomobile/"
   ]
 }
