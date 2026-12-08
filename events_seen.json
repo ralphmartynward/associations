@@ -1,6 +1,5 @@
 {
   "Artilect Fablab": [
-    "https://www.artilect.fr/event/fab-bd-412/register",
     "https://www.artilect.fr/event/wocsa-cybersecurite-382/register",
     "https://www.artilect.fr/event/marche-de-noel-samedi-12-decembre-454/",
     "https://www.artilect.fr/event/marche-de-noel-dimanche-13-decembre-455/",
@@ -11,7 +10,8 @@
     "https://www.artilect.fr/event/marche-de-noel-dimanche-20-decembre-457/",
     "https://www.artilect.fr/event/repas-de-noel-ouvert-a-tous-nos-membres-553/register",
     "https://www.artilect.fr/event/fab-bd-414/register",
-    "https://www.artilect.fr/event/fab-bd-415/register"
+    "https://www.artilect.fr/event/fab-bd-415/register",
+    "https://www.artilect.fr/event/musiclab-tous-les-lundis-18h30-20h-484/register"
   ],
   "Les Halles de la Transition": [
     "https://www.leshallesdelatransition.com/evenements-toulouse/collecte-secours-populaire",
@@ -51,7 +51,6 @@
     "https://www.leshallesdelatransition.com/evenements-toulouse/-soire-dcouverte-tapas-dautomne"
   ],
   "La Cantine Toulouse": [
-    "https://lamelee.com/evenement/masterclass-entrepreneuriale-ai-product-sprint-toulouse/",
     "https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/",
     "https://lamelee.com/evenement/meetup-jsco-defier-les-gafam-dans-lautomobile/"
   ]
