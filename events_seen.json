@@ -1,6 +1,5 @@
 {
   "Artilect Fablab": [
-    "https://www.artilect.fr/event/fab-bd-413/register",
     "https://www.artilect.fr/event/marche-de-noel-samedi-19-decembre-456/",
     "https://www.artilect.fr/event/marche-de-noel-dimanche-20-decembre-457/",
     "https://www.artilect.fr/event/repas-de-noel-ouvert-a-tous-nos-membres-553/register",
@@ -11,7 +10,8 @@
     "https://www.artilect.fr/event/fab-bd-416/register",
     "https://www.artilect.fr/event/fab-tronic-389/register",
     "https://www.artilect.fr/event/blitz-night-462/register",
-    "https://www.artilect.fr/event/rencontres-membres-le-samedi-au-fablab-539/register"
+    "https://www.artilect.fr/event/rencontres-membres-le-samedi-au-fablab-539/register",
+    "https://www.artilect.fr/event/musiclab-tous-les-lundis-18h30-20h-485/register"
   ],
   "Les Halles de la Transition": [
     "https://www.leshallesdelatransition.com/evenements-toulouse/yytjpps9marhwrp2672b9nz6rs4w4j",
@@ -58,7 +58,6 @@
     "https://www.leshallesdelatransition.com/evenements-toulouse/-dragbrunch-collectif-xi"
   ],
   "La Cantine Toulouse": [
-    "https://lamelee.com/evenement/tech-paf-de-nouvelle-annee-de-jsco/",
-    "https://lamelee.com/evenement/meetup-jsco-optimiser-son-seo-par-sami-touihri/"
+    "https://lamelee.com/evenement/tech-paf-de-nouvelle-annee-de-jsco/"
   ]
 }
